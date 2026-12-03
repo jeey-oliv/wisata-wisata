@@ -1,0 +1,86 @@
+row,col,residual
+Business,Ancient Ruins,2.3561542500204222
+Business,Ballets,4.539549308101705
+Business,Beaches,2.1616880202085125
+Business,Caverns & Caves,2.7059739477716125
+Business,Flea & Street Markets,9.478121856723558
+Business,Historic Sites,2.4822056448612453
+Business,History Museums,7.217768169194905
+Business,National Parks,5.702578017421121
+Business,Nature & Wildlife Areas,-7.764436000645437
+Business,Neighborhoods,0.6699236727889343
+Business,Points of Interest & Landmarks,-3.3325477366700933
+Business,Religious Sites,-0.22393248136160301
+Business,Spas,-0.5740795703627489
+Business,Speciality Museums,1.0514367122863884
+Business,Volcanos,12.006937173582216
+Business,Water Parks,-6.2848132027285555
+Business,Waterfalls,-1.6388132230023278
+Couples,Ancient Ruins,-2.032934377720982
+Couples,Ballets,-3.061486638244037
+Couples,Beaches,7.559436580978646
+Couples,Caverns & Caves,-2.308521660852042
+Couples,Flea & Street Markets,-5.667812004611525
+Couples,Historic Sites,-2.4899618633063945
+Couples,History Museums,-7.528806068424915
+Couples,National Parks,-8.494661495691467
+Couples,Nature & Wildlife Areas,13.299474782402612
+Couples,Neighborhoods,-1.4087918911639727
+Couples,Points of Interest & Landmarks,6.971164363121988
+Couples,Religious Sites,4.7519999675892155
+Couples,Spas,-1.0163016715227502
+Couples,Speciality Museums,-2.1533081494612376
+Couples,Volcanos,-13.936091413798094
+Couples,Water Parks,-24.724822640895788
+Couples,Waterfalls,5.448718837665729
+Family,Ancient Ruins,-0.8537035406979697
+Family,Ballets,-2.726478228546739
+Family,Beaches,-4.365364098033151
+Family,Caverns & Caves,-3.340595059957813
+Family,Flea & Street Markets,-3.620736620387105
+Family,Historic Sites,-4.1210150176537805
+Family,History Museums,-2.3358727651082165
+Family,National Parks,-0.4875072977976655
+Family,Nature & Wildlife Areas,-11.091214044051497
+Family,Neighborhoods,-1.869654567445067
+Family,Points of Interest & Landmarks,-11.779597245860245
+Family,Religious Sites,-5.0851976774623795
+Family,Spas,-2.1323011700831995
+Family,Speciality Museums,0.02938342179779866
+Family,Volcanos,-1.991431152539713
+Family,Water Parks,48.7002102664922
+Family,Waterfalls,-5.487926667283962
+Friends,Ancient Ruins,-0.10406633206095715
+Friends,Ballets,3.515894315945537
+Friends,Beaches,-6.028825139222381
+Friends,Caverns & Caves,5.5047251816064255
+Friends,Flea & Street Markets,2.1285671305950458
+Friends,Historic Sites,4.591999528046561
+Friends,History Museums,8.351571956425904
+Friends,National Parks,9.76070668715895
+Friends,Nature & Wildlife Areas,-5.216766977158818
+Friends,Neighborhoods,1.2934686839075367
+Friends,Points of Interest & Landmarks,1.7854119796191878
+Friends,Religious Sites,2.047733953666436
+Friends,Spas,0.08731059375122006
+Friends,Speciality Museums,2.6027387249947993
+Friends,Volcanos,15.515074008053286
+Friends,Water Parks,-9.03444538944758
+Friends,Waterfalls,1.1961980324382158
+Solo,Ancient Ruins,5.296797371030941
+Solo,Ballets,4.539293168503865
+Solo,Beaches,0.05573569023178989
+Solo,Caverns & Caves,1.6068414641498938
+Solo,Flea & Street Markets,12.201374701341141
+Solo,Historic Sites,4.937126695023751
+Solo,History Museums,5.073427152952485
+Solo,National Parks,2.1657410923862974
+Solo,Nature & Wildlife Areas,2.263040530654344
+Solo,Neighborhoods,4.247757089951556
+Solo,Points of Interest & Landmarks,4.823527965041652
+Solo,Religious Sites,-4.163446278541504
+Solo,Spas,6.208941081090175
+Solo,Speciality Museums,0.21487338756067867
+Solo,Volcanos,5.529066322958894
+Solo,Water Parks,-18.879825698864895
+Solo,Waterfalls,-3.0984923537648323

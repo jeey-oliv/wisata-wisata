@@ -1,0 +1,11 @@
+group_a,group_b,z,p_bonferroni,test
+Business,Couples,4.489865257868764,7.126824122600684e-05,RQ3 Rating by visit mode
+Business,Family,1.968198347413474,0.4904522035193373,RQ3 Rating by visit mode
+Business,Friends,3.3820289877788574,0.00719525515020546,RQ3 Rating by visit mode
+Business,Solo,5.1714464193538845,2.3228888158125778e-06,RQ3 Rating by visit mode
+Couples,Family,-9.63976730827544,5.431094698237925e-21,RQ3 Rating by visit mode
+Couples,Friends,-3.6786641119734598,0.0023445880429351345,RQ3 Rating by visit mode
+Couples,Solo,2.357315924990057,0.18407578918175038,RQ3 Rating by visit mode
+Family,Friends,4.695429637511654,2.6604693788416682e-05,RQ3 Rating by visit mode
+Family,Solo,8.300033195631748,1.0408230864713949e-15,RQ3 Rating by visit mode
+Friends,Solo,4.62220866059537,3.796758237605442e-05,RQ3 Rating by visit mode

@@ -1,0 +1,85 @@
+AttractionType,VisitMode,count,pct5
+Ancient Ruins,Business,13,0.38461538461538464
+Ancient Ruins,Couples,206,0.3786407766990291
+Ancient Ruins,Family,156,0.41025641025641024
+Ancient Ruins,Friends,119,0.35294117647058826
+Ancient Ruins,Solo,87,0.4482758620689655
+Ballets,Business,14,0.7857142857142857
+Ballets,Couples,116,0.4482758620689655
+Ballets,Family,80,0.525
+Ballets,Friends,109,0.44036697247706424
+Ballets,Solo,58,0.3448275862068966
+Beaches,Business,153,0.4444444444444444
+Beaches,Couples,4964,0.33420628525382756
+Beaches,Family,2894,0.34934346924671733
+Beaches,Friends,1971,0.3480466768138001
+Beaches,Solo,935,0.32941176470588235
+Caverns & Caves,Business,5,0.8
+Caverns & Caves,Couples,38,0.631578947368421
+Caverns & Caves,Family,18,0.5555555555555556
+Caverns & Caves,Friends,57,0.6491228070175439
+Caverns & Caves,Solo,17,0.5882352941176471
+Flea & Street Markets,Business,53,0.33962264150943394
+Flea & Street Markets,Couples,409,0.2860635696821516
+Flea & Street Markets,Family,310,0.32903225806451614
+Flea & Street Markets,Friends,309,0.2815533980582524
+Flea & Street Markets,Solo,243,0.2757201646090535
+Historic Sites,Business,17,0.29411764705882354
+Historic Sites,Couples,281,0.15302491103202848
+Historic Sites,Family,167,0.281437125748503
+Historic Sites,Friends,224,0.16517857142857142
+Historic Sites,Solo,109,0.3302752293577982
+History Museums,Business,36,0.4722222222222222
+History Museums,Couples,249,0.4538152610441767
+History Museums,Family,242,0.4669421487603306
+History Museums,Friends,321,0.5077881619937694
+History Museums,Solo,130,0.49230769230769234
+National Parks,Business,20,0.7
+National Parks,Couples,86,0.6744186046511628
+National Parks,Family,141,0.5531914893617021
+National Parks,Friends,206,0.6019417475728155
+National Parks,Solo,58,0.7068965517241379
+Nature & Wildlife Areas,Business,59,0.5932203389830508
+Nature & Wildlife Areas,Couples,6391,0.5021123454858395
+Nature & Wildlife Areas,Family,3125,0.44576
+Nature & Wildlife Areas,Friends,2467,0.473044183218484
+Nature & Wildlife Areas,Solo,1209,0.45492142266335817
+Neighborhoods,Business,1,1.0
+Neighborhoods,Couples,12,0.5833333333333334
+Neighborhoods,Family,6,0.16666666666666666
+Neighborhoods,Friends,13,0.46153846153846156
+Neighborhoods,Solo,12,0.6666666666666666
+Points of Interest & Landmarks,Business,45,0.5333333333333333
+Points of Interest & Landmarks,Couples,2906,0.42945629731589813
+Points of Interest & Landmarks,Family,1298,0.3882896764252696
+Points of Interest & Landmarks,Friends,1357,0.4561532792925571
+Points of Interest & Landmarks,Solo,646,0.4582043343653251
+Religious Sites,Business,77,0.5324675324675324
+Religious Sites,Couples,2990,0.45418060200668897
+Religious Sites,Family,1706,0.44431418522860494
+Religious Sites,Friends,1464,0.44808743169398907
+Religious Sites,Solo,474,0.4430379746835443
+Spas,Couples,8,0.625
+Spas,Family,2,0.0
+Spas,Friends,6,0.8333333333333334
+Spas,Solo,12,0.75
+Speciality Museums,Business,1,1.0
+Speciality Museums,Couples,5,0.4
+Speciality Museums,Family,9,0.4444444444444444
+Speciality Museums,Friends,13,0.38461538461538464
+Speciality Museums,Solo,3,0.0
+Volcanos,Business,90,0.4777777777777778
+Volcanos,Couples,518,0.3474903474903475
+Volcanos,Family,615,0.33983739837398375
+Volcanos,Friends,819,0.47374847374847373
+Volcanos,Solo,276,0.44565217391304346
+Water Parks,Business,21,0.6190476190476191
+Water Parks,Couples,1359,0.7247976453274466
+Water Parks,Family,3942,0.7158802638254693
+Water Parks,Friends,1000,0.693
+Water Parks,Solo,107,0.7102803738317757
+Waterfalls,Business,18,0.6111111111111112
+Waterfalls,Couples,1082,0.3133086876155268
+Waterfalls,Family,506,0.2845849802371542
+Waterfalls,Friends,490,0.3469387755102041
+Waterfalls,Solo,149,0.37583892617449666

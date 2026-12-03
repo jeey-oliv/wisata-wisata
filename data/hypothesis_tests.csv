@@ -1,0 +1,6 @@
+test,method,statistic,p_value,effect_size_name,effect_size
+RQ2 Rating by city,Kruskal-Wallis,314.11210598383235,6.186184038774511e-69,epsilon-squared,0.005897029984390431
+RQ3 Rating by visit mode,Kruskal-Wallis,133.31100692799671,7.624050904158998e-28,epsilon-squared,0.0024432878021350348
+RQ4 Rating: domestic vs international,Mann-Whitney U,122699502.0,2.7331424401813215e-11,r = Z/sqrt(N),0.028949513194051053
+RQ5a Visit mode x attraction type,Chi-square,5978.538770885864,0.0,Cramer's V,0.16804151268448891
+RQ5b Visit mode x destination city,Chi-square,1716.300314738447,0.0,Cramer's V,0.12732998743928683

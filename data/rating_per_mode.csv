@@ -1,0 +1,6 @@
+VisitMode,jumlah,median,q1,q3,IQR
+Business,623,4.0,4.0,5.0,1.0
+Couples,21620,4.0,4.0,5.0,1.0
+Family,15217,4.0,4.0,5.0,1.0
+Friends,10945,4.0,4.0,5.0,1.0
+Solo,4525,4.0,4.0,5.0,1.0

@@ -1,0 +1,154 @@
+UserCountry,count,avg_rating,continent
+Australia,13322,4.219711754991743,Australia & Oceania
+United Kingdom,6722,4.164088069027075,Europe
+United States,6261,4.160836927008465,America
+Indonesia,4842,4.265386204047914,Asia
+Singapore,2807,4.027075169219808,Asia
+India,2543,4.208022021234762,Asia
+Malaysia,1581,4.029095509171411,Asia
+Canada,1486,4.186406460296097,America
+New Zealand,1479,4.148749154834348,Australia & Oceania
+Netherlands,859,3.910360884749709,Europe
+China,645,4.054263565891473,Asia
+Poland,644,3.9736024844720497,Europe
+South Africa,630,4.049206349206349,Africa
+Germany,538,4.078066914498141,Europe
+United Arab Emirates,529,4.149338374291116,Asia
+Georgia,468,3.9551282051282053,Europe
+Thailand,453,3.9536423841059603,Asia
+Philippines,419,3.9856801909307875,Asia
+France,415,4.069879518072289,Europe
+Belgium,310,3.9193548387096775,Europe
+Spain,299,3.959866220735786,Europe
+Italy,278,4.086330935251799,Europe
+Sweden,269,3.895910780669145,Europe
+Switzerland,259,4.042471042471043,Europe
+Japan,246,4.17479674796748,Asia
+Denmark,236,3.809322033898305,Europe
+Ireland,226,4.110619469026549,Europe
+Romania,195,4.333333333333333,Europe
+Finland,165,3.9212121212121214,Europe
+Vietnam,163,4.184049079754601,Asia
+Egypt,157,4.286624203821656,Africa
+Norway,153,4.0130718954248366,Europe
+Portugal,147,4.054421768707483,Europe
+Bangladesh,141,4.304964539007092,Asia
+Brazil,140,4.014285714285714,America
+Turkey,138,4.318840579710145,Asia
+Saudi Arabia,134,4.395522388059701,Asia
+Czech Republic,132,3.871212121212121,Europe
+South Korea,124,4.112903225806452,Asia
+Qatar,122,4.245901639344262,Asia
+Greece,114,4.2894736842105265,Europe
+Sri Lanka,100,4.35,Asia
+Mexico,100,4.31,America
+Russia,86,4.151162790697675,Europe
+Taiwan,86,4.093023255813954,Asia
+Austria,85,4.235294117647059,Europe
+Hungary,78,4.397435897435898,Europe
+Bulgaria,67,4.164179104477612,Europe
+Cyprus,66,4.181818181818182,Asia
+Slovenia,61,4.081967213114754,Europe
+Estonia,60,4.483333333333333,Europe
+Iran,57,4.456140350877193,Asia
+Slovakia,55,4.254545454545455,Europe
+Croatia,53,4.471698113207547,Europe
+Lithuania,48,4.333333333333333,Europe
+Cambodia,48,3.5416666666666665,Asia
+Brunei Darussalam,45,4.222222222222222,Asia
+Malta,42,4.380952380952381,Europe
+Kuwait,41,4.390243902439025,Asia
+Serbia,39,4.384615384615385,Europe
+Jordan,38,4.315789473684211,Asia
+Latvia,38,4.131578947368421,Europe
+Lebanon,38,4.2894736842105265,Asia
+Oman,36,4.305555555555555,Asia
+Chile,34,3.8529411764705883,America
+Mauritius,31,4.064516129032258,Africa
+Argentina,31,4.064516129032258,America
+Pakistan,31,3.967741935483871,Asia
+Nepal,31,4.419354838709677,Asia
+Iceland,29,4.310344827586207,Europe
+Bahrain,28,4.035714285714286,Asia
+Costa Rica,25,3.96,America
+Asia,24,3.8333333333333335,Asia
+Ukraine,24,4.333333333333333,Europe
+Luxembourg,24,4.208333333333333,Europe
+Maldives,24,4.291666666666667,Asia
+Israel,23,4.173913043478261,Asia
+Mariana Islands,21,4.476190476190476,Australia & Oceania
+Hong Kong,20,4.3,Asia
+Republic of North Macedonia,19,4.368421052631579,Europe
+Kenya,16,4.125,Africa
+East Timor,15,4.333333333333333,Asia
+Morocco,15,4.2,Africa
+Myanmar,14,3.857142857142857,Asia
+Colombia,12,4.583333333333333,America
+Ecuador,12,3.9166666666666665,America
+Jamaica,11,4.0,America
+Puerto Rico,11,4.454545454545454,America
+Fiji,11,3.6363636363636362,Australia & Oceania
+Mongolia,9,4.444444444444445,Asia
+Tanzania,9,3.888888888888889,Africa
+Europe,8,3.875,Europe
+Peru,8,4.25,America
+NIGERIA,8,3.625,Africa
+Curacao,8,3.75,America
+Panama,7,4.857142857142857,America
+Guatemala,7,4.142857142857143,America
+Bosnia and Herzegovina,7,4.571428571428571,Europe
+Palestine,7,4.428571428571429,Asia
+Moldova,6,4.5,Europe
+Tunisia,6,4.333333333333333,Africa
+Yemen,6,4.5,Asia
+Angola,6,3.1666666666666665,Africa
+Albania,5,4.4,Europe
+Montenegro,5,4.2,Europe
+Papua New Guinea,5,4.8,Australia & Oceania
+St Martin / St Maarten,5,4.4,America
+Laos,5,3.4,Asia
+Ghana,5,4.4,Africa
+Trinidad and Tobago,5,4.8,America
+French Polynesia,5,3.2,Australia & Oceania
+Senegal,4,3.75,Africa
+Namibia,4,4.75,Africa
+Bahamas,4,4.5,America
+Algeria,4,4.5,Africa
+Belarus,4,5.0,Europe
+Botswana,4,4.5,Africa
+Rwanda,4,4.25,Africa
+Turks and Caicos Islands,3,4.0,America
+Bhutan,3,4.666666666666667,Asia
+Azerbaijan,3,4.666666666666667,Europe
+Honduras,3,3.6666666666666665,America
+Kazakhstan,3,4.666666666666667,Asia
+Iraq,3,4.666666666666667,Asia
+New Caledonia,3,3.6666666666666665,Australia & Oceania
+Vanuatu,3,4.0,Australia & Oceania
+Belize,2,4.5,America
+Armenia,2,4.0,Asia
+Barbados,2,4.5,America
+Zambia,2,3.0,Africa
+Uruguay,2,3.0,America
+Seychelles,2,3.5,Africa
+Cameroon,2,3.5,Africa
+Ethiopia,2,4.0,Africa
+Grand Cayman,2,4.5,America
+Marshall Islands,2,5.0,Australia & Oceania
+Dominican Republic,2,4.5,America
+Nicaragua,2,4.0,America
+Mozambique,2,3.5,Africa
+Monaco,2,2.5,Europe
+Uganda,2,4.5,Africa
+Burkina Faso,1,3.0,Africa
+Bolivia,1,5.0,America
+Afghanistan,1,5.0,Asia
+Cuba,1,1.0,America
+Kyrgyzstan,1,5.0,Asia
+Libya,1,5.0,Asia
+Cape Verde,1,4.0,Africa
+Chad,1,3.0,Africa
+Tonga,1,5.0,Australia & Oceania
+Sudan,1,5.0,Africa
+Uzbekistan,1,5.0,Asia
+Zimbabwe,1,5.0,Africa

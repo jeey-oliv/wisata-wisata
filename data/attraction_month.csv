@@ -1,0 +1,356 @@
+AttractionId,Attraction,VisitMonth,count
+369,Kuta Beach - Bali,1,249
+369,Kuta Beach - Bali,2,221
+369,Kuta Beach - Bali,3,251
+369,Kuta Beach - Bali,4,265
+369,Kuta Beach - Bali,5,262
+369,Kuta Beach - Bali,6,249
+369,Kuta Beach - Bali,7,252
+369,Kuta Beach - Bali,8,230
+369,Kuta Beach - Bali,9,200
+369,Kuta Beach - Bali,10,189
+369,Kuta Beach - Bali,11,159
+369,Kuta Beach - Bali,12,238
+481,Nusa Dua Beach,1,196
+481,Nusa Dua Beach,2,128
+481,Nusa Dua Beach,3,132
+481,Nusa Dua Beach,4,173
+481,Nusa Dua Beach,5,176
+481,Nusa Dua Beach,6,224
+481,Nusa Dua Beach,7,208
+481,Nusa Dua Beach,8,209
+481,Nusa Dua Beach,9,186
+481,Nusa Dua Beach,10,178
+481,Nusa Dua Beach,11,118
+481,Nusa Dua Beach,12,176
+640,Sacred Monkey Forest Sanctuary,1,1210
+640,Sacred Monkey Forest Sanctuary,2,988
+640,Sacred Monkey Forest Sanctuary,3,904
+640,Sacred Monkey Forest Sanctuary,4,979
+640,Sacred Monkey Forest Sanctuary,5,953
+640,Sacred Monkey Forest Sanctuary,6,931
+640,Sacred Monkey Forest Sanctuary,7,1088
+640,Sacred Monkey Forest Sanctuary,8,1218
+640,Sacred Monkey Forest Sanctuary,9,1328
+640,Sacred Monkey Forest Sanctuary,10,1279
+640,Sacred Monkey Forest Sanctuary,11,1122
+640,Sacred Monkey Forest Sanctuary,12,1198
+650,Sanur Beach,1,276
+650,Sanur Beach,2,261
+650,Sanur Beach,3,238
+650,Sanur Beach,4,247
+650,Sanur Beach,5,279
+650,Sanur Beach,6,270
+650,Sanur Beach,7,291
+650,Sanur Beach,8,292
+650,Sanur Beach,9,270
+650,Sanur Beach,10,247
+650,Sanur Beach,11,163
+650,Sanur Beach,12,210
+673,Seminyak Beach,1,202
+673,Seminyak Beach,2,190
+673,Seminyak Beach,3,205
+673,Seminyak Beach,4,254
+673,Seminyak Beach,5,246
+673,Seminyak Beach,6,247
+673,Seminyak Beach,7,285
+673,Seminyak Beach,8,289
+673,Seminyak Beach,9,270
+673,Seminyak Beach,10,260
+673,Seminyak Beach,11,210
+673,Seminyak Beach,12,256
+737,Tanah Lot Temple,1,278
+737,Tanah Lot Temple,2,249
+737,Tanah Lot Temple,3,252
+737,Tanah Lot Temple,4,286
+737,Tanah Lot Temple,5,299
+737,Tanah Lot Temple,6,325
+737,Tanah Lot Temple,7,295
+737,Tanah Lot Temple,8,295
+737,Tanah Lot Temple,9,275
+737,Tanah Lot Temple,10,249
+737,Tanah Lot Temple,11,250
+737,Tanah Lot Temple,12,299
+748,Tegalalang Rice Terrace,1,450
+748,Tegalalang Rice Terrace,2,406
+748,Tegalalang Rice Terrace,3,477
+748,Tegalalang Rice Terrace,4,563
+748,Tegalalang Rice Terrace,5,450
+748,Tegalalang Rice Terrace,6,469
+748,Tegalalang Rice Terrace,7,433
+748,Tegalalang Rice Terrace,8,484
+748,Tegalalang Rice Terrace,9,559
+748,Tegalalang Rice Terrace,10,602
+748,Tegalalang Rice Terrace,11,446
+748,Tegalalang Rice Terrace,12,476
+749,Tegenungan Waterfall,1,147
+749,Tegenungan Waterfall,2,140
+749,Tegenungan Waterfall,3,145
+749,Tegenungan Waterfall,4,194
+749,Tegenungan Waterfall,5,223
+749,Tegenungan Waterfall,6,178
+749,Tegenungan Waterfall,7,206
+749,Tegenungan Waterfall,8,209
+749,Tegenungan Waterfall,9,244
+749,Tegenungan Waterfall,10,200
+749,Tegenungan Waterfall,11,148
+749,Tegenungan Waterfall,12,156
+824,Uluwatu Temple,1,261
+824,Uluwatu Temple,2,245
+824,Uluwatu Temple,3,233
+824,Uluwatu Temple,4,278
+824,Uluwatu Temple,5,284
+824,Uluwatu Temple,6,339
+824,Uluwatu Temple,7,333
+824,Uluwatu Temple,8,340
+824,Uluwatu Temple,9,278
+824,Uluwatu Temple,10,263
+824,Uluwatu Temple,11,229
+824,Uluwatu Temple,12,276
+841,Waterbom Bali,1,625
+841,Waterbom Bali,2,319
+841,Waterbom Bali,3,337
+841,Waterbom Bali,4,542
+841,Waterbom Bali,5,516
+841,Waterbom Bali,6,531
+841,Waterbom Bali,7,812
+841,Waterbom Bali,8,573
+841,Waterbom Bali,9,652
+841,Waterbom Bali,10,614
+841,Waterbom Bali,11,398
+841,Waterbom Bali,12,510
+877,Balekambang Beach,1,4
+877,Balekambang Beach,2,1
+877,Balekambang Beach,3,2
+877,Balekambang Beach,4,5
+877,Balekambang Beach,5,3
+877,Balekambang Beach,6,5
+877,Balekambang Beach,7,4
+877,Balekambang Beach,9,1
+877,Balekambang Beach,10,3
+877,Balekambang Beach,11,2
+877,Balekambang Beach,12,6
+888,Bromo Tengger Semeru National Park,1,15
+888,Bromo Tengger Semeru National Park,2,13
+888,Bromo Tengger Semeru National Park,3,21
+888,Bromo Tengger Semeru National Park,4,30
+888,Bromo Tengger Semeru National Park,5,27
+888,Bromo Tengger Semeru National Park,6,39
+888,Bromo Tengger Semeru National Park,7,36
+888,Bromo Tengger Semeru National Park,8,65
+888,Bromo Tengger Semeru National Park,9,47
+888,Bromo Tengger Semeru National Park,10,30
+888,Bromo Tengger Semeru National Park,11,20
+888,Bromo Tengger Semeru National Park,12,38
+897,Coban Rondo Waterfall,1,6
+897,Coban Rondo Waterfall,2,3
+897,Coban Rondo Waterfall,3,4
+897,Coban Rondo Waterfall,4,2
+897,Coban Rondo Waterfall,5,4
+897,Coban Rondo Waterfall,6,4
+897,Coban Rondo Waterfall,7,3
+897,Coban Rondo Waterfall,8,6
+897,Coban Rondo Waterfall,9,5
+897,Coban Rondo Waterfall,10,5
+897,Coban Rondo Waterfall,11,6
+897,Coban Rondo Waterfall,12,7
+913,Goa Cina Beach,1,6
+913,Goa Cina Beach,2,3
+913,Goa Cina Beach,4,6
+913,Goa Cina Beach,5,3
+913,Goa Cina Beach,6,10
+913,Goa Cina Beach,7,4
+913,Goa Cina Beach,8,7
+913,Goa Cina Beach,9,3
+913,Goa Cina Beach,10,2
+913,Goa Cina Beach,11,3
+913,Goa Cina Beach,12,7
+920,Jodipan Colorful Village,1,1
+920,Jodipan Colorful Village,2,7
+920,Jodipan Colorful Village,3,1
+920,Jodipan Colorful Village,4,5
+920,Jodipan Colorful Village,5,5
+920,Jodipan Colorful Village,6,1
+920,Jodipan Colorful Village,7,4
+920,Jodipan Colorful Village,8,5
+920,Jodipan Colorful Village,9,4
+920,Jodipan Colorful Village,10,6
+920,Jodipan Colorful Village,11,1
+920,Jodipan Colorful Village,12,4
+928,Khayangan Reflexology & Massage,1,1
+928,Khayangan Reflexology & Massage,3,3
+928,Khayangan Reflexology & Massage,4,1
+928,Khayangan Reflexology & Massage,5,2
+928,Khayangan Reflexology & Massage,7,2
+928,Khayangan Reflexology & Massage,8,7
+928,Khayangan Reflexology & Massage,9,5
+928,Khayangan Reflexology & Massage,10,1
+928,Khayangan Reflexology & Massage,11,5
+928,Khayangan Reflexology & Massage,12,1
+937,Malang City Square,1,4
+937,Malang City Square,2,4
+937,Malang City Square,3,6
+937,Malang City Square,4,7
+937,Malang City Square,5,2
+937,Malang City Square,6,2
+937,Malang City Square,7,4
+937,Malang City Square,8,9
+937,Malang City Square,9,5
+937,Malang City Square,10,9
+937,Malang City Square,11,5
+937,Malang City Square,12,7
+947,Mount Semeru Volcano,1,2
+947,Mount Semeru Volcano,2,4
+947,Mount Semeru Volcano,3,4
+947,Mount Semeru Volcano,4,7
+947,Mount Semeru Volcano,5,7
+947,Mount Semeru Volcano,6,9
+947,Mount Semeru Volcano,7,12
+947,Mount Semeru Volcano,8,15
+947,Mount Semeru Volcano,9,7
+947,Mount Semeru Volcano,10,7
+947,Mount Semeru Volcano,11,3
+947,Mount Semeru Volcano,12,6
+949,Museum Malang Tempo Doeloe,1,2
+949,Museum Malang Tempo Doeloe,2,3
+949,Museum Malang Tempo Doeloe,3,4
+949,Museum Malang Tempo Doeloe,4,2
+949,Museum Malang Tempo Doeloe,5,2
+949,Museum Malang Tempo Doeloe,6,1
+949,Museum Malang Tempo Doeloe,8,3
+949,Museum Malang Tempo Doeloe,9,3
+949,Museum Malang Tempo Doeloe,10,2
+949,Museum Malang Tempo Doeloe,11,3
+949,Museum Malang Tempo Doeloe,12,6
+975,Sempu Island,1,4
+975,Sempu Island,2,2
+975,Sempu Island,3,3
+975,Sempu Island,4,4
+975,Sempu Island,5,7
+975,Sempu Island,6,7
+975,Sempu Island,7,5
+975,Sempu Island,8,7
+975,Sempu Island,9,3
+975,Sempu Island,10,5
+975,Sempu Island,11,3
+975,Sempu Island,12,3
+1133,Jomblang Cave,1,10
+1133,Jomblang Cave,2,15
+1133,Jomblang Cave,3,13
+1133,Jomblang Cave,4,10
+1133,Jomblang Cave,5,15
+1133,Jomblang Cave,6,8
+1133,Jomblang Cave,7,16
+1133,Jomblang Cave,8,8
+1133,Jomblang Cave,9,12
+1133,Jomblang Cave,10,12
+1133,Jomblang Cave,11,9
+1133,Jomblang Cave,12,7
+1137,Kalibiru National Park,1,10
+1137,Kalibiru National Park,2,6
+1137,Kalibiru National Park,3,14
+1137,Kalibiru National Park,4,8
+1137,Kalibiru National Park,5,14
+1137,Kalibiru National Park,6,8
+1137,Kalibiru National Park,7,13
+1137,Kalibiru National Park,8,10
+1137,Kalibiru National Park,9,11
+1137,Kalibiru National Park,10,8
+1137,Kalibiru National Park,11,5
+1137,Kalibiru National Park,12,23
+1166,Malioboro Road,1,114
+1166,Malioboro Road,2,116
+1166,Malioboro Road,3,85
+1166,Malioboro Road,4,103
+1166,Malioboro Road,5,99
+1166,Malioboro Road,6,117
+1166,Malioboro Road,7,113
+1166,Malioboro Road,8,146
+1166,Malioboro Road,9,109
+1166,Malioboro Road,10,102
+1166,Malioboro Road,11,102
+1166,Malioboro Road,12,118
+1171,Merapi Volcano,1,159
+1171,Merapi Volcano,2,168
+1171,Merapi Volcano,3,205
+1171,Merapi Volcano,4,201
+1171,Merapi Volcano,5,165
+1171,Merapi Volcano,6,156
+1171,Merapi Volcano,7,161
+1171,Merapi Volcano,8,213
+1171,Merapi Volcano,9,162
+1171,Merapi Volcano,10,202
+1171,Merapi Volcano,11,231
+1171,Merapi Volcano,12,212
+1220,Ramayana Ballet at Prambanan,1,20
+1220,Ramayana Ballet at Prambanan,2,17
+1220,Ramayana Ballet at Prambanan,3,19
+1220,Ramayana Ballet at Prambanan,4,30
+1220,Ramayana Ballet at Prambanan,5,42
+1220,Ramayana Ballet at Prambanan,6,40
+1220,Ramayana Ballet at Prambanan,7,40
+1220,Ramayana Ballet at Prambanan,8,41
+1220,Ramayana Ballet at Prambanan,9,44
+1220,Ramayana Ballet at Prambanan,10,31
+1220,Ramayana Ballet at Prambanan,11,33
+1220,Ramayana Ballet at Prambanan,12,20
+1225,Ratu Boko Temple,1,9
+1225,Ratu Boko Temple,2,10
+1225,Ratu Boko Temple,3,13
+1225,Ratu Boko Temple,4,14
+1225,Ratu Boko Temple,5,15
+1225,Ratu Boko Temple,6,26
+1225,Ratu Boko Temple,7,14
+1225,Ratu Boko Temple,8,23
+1225,Ratu Boko Temple,9,21
+1225,Ratu Boko Temple,10,13
+1225,Ratu Boko Temple,11,17
+1225,Ratu Boko Temple,12,29
+1238,Sewu Temple,1,21
+1238,Sewu Temple,2,28
+1238,Sewu Temple,3,26
+1238,Sewu Temple,4,30
+1238,Sewu Temple,5,48
+1238,Sewu Temple,6,20
+1238,Sewu Temple,7,40
+1238,Sewu Temple,8,34
+1238,Sewu Temple,9,35
+1238,Sewu Temple,10,32
+1238,Sewu Temple,11,20
+1238,Sewu Temple,12,43
+1278,Ullen Sentalu Museum,1,83
+1278,Ullen Sentalu Museum,2,35
+1278,Ullen Sentalu Museum,3,77
+1278,Ullen Sentalu Museum,4,76
+1278,Ullen Sentalu Museum,5,70
+1278,Ullen Sentalu Museum,6,76
+1278,Ullen Sentalu Museum,7,72
+1278,Ullen Sentalu Museum,8,162
+1278,Ullen Sentalu Museum,9,70
+1278,Ullen Sentalu Museum,10,78
+1278,Ullen Sentalu Museum,11,73
+1278,Ullen Sentalu Museum,12,106
+1280,Water Castle (Tamansari),1,29
+1280,Water Castle (Tamansari),2,21
+1280,Water Castle (Tamansari),3,31
+1280,Water Castle (Tamansari),4,30
+1280,Water Castle (Tamansari),5,35
+1280,Water Castle (Tamansari),6,19
+1280,Water Castle (Tamansari),7,32
+1280,Water Castle (Tamansari),8,40
+1280,Water Castle (Tamansari),9,44
+1280,Water Castle (Tamansari),10,28
+1280,Water Castle (Tamansari),11,15
+1280,Water Castle (Tamansari),12,49
+1297,Yogyakarta Palace,1,64
+1297,Yogyakarta Palace,2,68
+1297,Yogyakarta Palace,3,67
+1297,Yogyakarta Palace,4,93
+1297,Yogyakarta Palace,5,63
+1297,Yogyakarta Palace,6,50
+1297,Yogyakarta Palace,7,83
+1297,Yogyakarta Palace,8,86
+1297,Yogyakarta Palace,9,64
+1297,Yogyakarta Palace,10,58
+1297,Yogyakarta Palace,11,47
+1297,Yogyakarta Palace,12,55
